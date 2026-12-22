@@ -1,4 +1,4 @@
-const APP_VERSION = 'v1.3.0';
+const APP_VERSION = 'v1.3.1';
 
 let deferredPrompt = null;
 let installCardElement = null;
